@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:59:53.079Z",
+  "generatedAt": "2026-12-15T07:45:13.250Z",
   "owner": "lukejones3",
   "totals": {
-    "commits7d": 0,
-    "commits30d": 0,
-    "activeProjects": 0
+    "commits7d": 8,
+    "commits30d": 8,
+    "activeProjects": 4
   },
   "projects": [
     {
@@ -14,10 +14,10 @@
       "repo": "job-market-analytics",
       "repository": "https://github.com/lukejones3/job-market-analytics",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 0,
-      "lastCommitAt": "2026-10-31T07:04:20Z",
-      "lastCommitMessage": "Use shared runtime socket for Airflow memory broker"
+      "commits7d": 1,
+      "commits30d": 1,
+      "lastCommitAt": "2026-12-14T19:14:25Z",
+      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
     },
     {
       "id": "life-control-plane",
@@ -25,10 +25,10 @@
       "repo": "life-control-plane",
       "repository": "https://github.com/lukejones3/life-control-plane",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 0,
-      "lastCommitAt": "2026-10-06T23:28:47Z",
-      "lastCommitMessage": "Revert \"feat: expand the Life Control Plane\""
+      "commits7d": 1,
+      "commits30d": 1,
+      "lastCommitAt": "2026-12-14T19:14:32Z",
+      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
     },
     {
       "id": "life-topology-lab",
@@ -36,10 +36,10 @@
       "repo": "life-topology-lab",
       "repository": "https://github.com/lukejones3/life-topology-lab",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 0,
-      "lastCommitAt": "2026-08-07T17:58:02Z",
-      "lastCommitMessage": "fix: harden model dependency supply chain"
+      "commits7d": 1,
+      "commits30d": 1,
+      "lastCommitAt": "2026-12-14T19:14:30Z",
+      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
     },
     {
       "id": "portfolio",
@@ -47,18 +47,13 @@
       "repo": "luke-jones-portfolio",
       "repository": "https://github.com/lukejones3/luke-jones-portfolio",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 0,
-      "lastCommitAt": "2026-08-07T07:37:54Z",
-      "lastCommitMessage": "refine portfolio copy for direct professional tone"
+      "commits7d": 5,
+      "commits30d": 5,
+      "lastCommitAt": "2026-12-14T19:18:56Z",
+      "lastCommitMessage": "Link runnable project samples from portfolio and correct ATS count"
     }
   ],
   "contributionDays": [
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-17",
       "count": 0,
@@ -1871,11 +1866,72 @@
     },
     {
       "date": "2026-12-14",
+      "count": 8,
+      "level": 4
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
   ],
   "recentCommits": [
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "0684bd9",
+      "timestamp": "2026-12-14T19:18:56Z",
+      "message": "Link runnable project samples from portfolio and correct ATS count"
+    },
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "80f26e0",
+      "timestamp": "2026-12-14T19:17:58Z",
+      "message": "Add public-safe runnable portfolio samples"
+    },
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "1508e81",
+      "timestamp": "2026-12-14T19:17:55Z",
+      "message": "Add public-safe runnable portfolio samples"
+    },
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "5934675",
+      "timestamp": "2026-12-14T19:17:53Z",
+      "message": "Add public-safe runnable portfolio samples"
+    },
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "81baf1c",
+      "timestamp": "2026-12-14T19:14:37Z",
+      "message": "Rewrite README around the actual project and how to use it"
+    },
+    {
+      "projectId": "life-control-plane",
+      "projectName": "Life Control Plane",
+      "sha": "3133197",
+      "timestamp": "2026-12-14T19:14:32Z",
+      "message": "Rewrite README around the actual project and how to use it"
+    },
+    {
+      "projectId": "life-topology-lab",
+      "projectName": "Life Topology Lab",
+      "sha": "985fda5",
+      "timestamp": "2026-12-14T19:14:30Z",
+      "message": "Rewrite README around the actual project and how to use it"
+    },
+    {
+      "projectId": "lander-data",
+      "projectName": "Lander data platform",
+      "sha": "868b1fb",
+      "timestamp": "2026-12-14T19:14:25Z",
+      "message": "Rewrite README around the actual project and how to use it"
+    },
     {
       "projectId": "lander-data",
       "projectName": "Lander data platform",
@@ -2029,62 +2085,6 @@
       "sha": "cf79d75",
       "timestamp": "2026-10-25T02:49:56Z",
       "message": "Grant and validate web account cleanup and milestone permissions"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "9b966ae",
-      "timestamp": "2026-10-25T02:45:27Z",
-      "message": "Verify maintenance commands and support bounded crawler repair pilots"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "53832ad",
-      "timestamp": "2026-10-25T02:42:32Z",
-      "message": "Add scheduled operational health checks and recovery tooling"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "5749b4d",
-      "timestamp": "2026-10-25T02:41:52Z",
-      "message": "Repair scale pipeline, billing lifecycle, retention and publication integrity"
-    },
-    {
-      "projectId": "life-control-plane",
-      "projectName": "Life Control Plane",
-      "sha": "180d393",
-      "timestamp": "2026-10-06T23:28:47Z",
-      "message": "Revert \"feat: expand the Life Control Plane\""
-    },
-    {
-      "projectId": "life-control-plane",
-      "projectName": "Life Control Plane",
-      "sha": "8d2b5eb",
-      "timestamp": "2026-10-06T23:27:54Z",
-      "message": "feat: expand the Life Control Plane"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "6592cbf",
-      "timestamp": "2026-10-06T18:09:50Z",
-      "message": "Career Host: Phenom, Avature, and SuccessFactors api_recipe crawlers"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "c19c4cf",
-      "timestamp": "2026-10-06T18:09:43Z",
-      "message": "Add employer feed registry and nightly runner"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "1244882",
-      "timestamp": "2026-10-06T18:09:35Z",
-      "message": "Expand iCIMS tenants via Common Crawl: pending-staged miner, harvester-consistent validator, weekly DAG wiring"
     }
   ]
 }
