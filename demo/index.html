@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life Control Plane · Personal dashboard | Luke Jones</title>
+<meta name="description" content="What can I finish before lunch? Set a time budget, check something off and see which tasks now fit.">
+<link rel="canonical" href="https://luke-jones.ljjones31.chatgpt.site/control/">
+<meta property="og:title" content="Life Control Plane · Personal dashboard | Luke Jones">
+<meta property="og:description" content="What can I finish before lunch? Set a time budget, check something off and see which tasks now fit.">
+<meta property="og:url" content="https://luke-jones.ljjones31.chatgpt.site/control/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Life Control Plane","description":"What can I finish before lunch? Set a time budget, check something off and see which tasks now fit.","codeRepository":"https://github.com/lukejones3/life-control-plane","author":{"@type":"Person","name":"Luke Jones","url":"https://luke-jones.ljjones31.chatgpt.site/"}}</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152242;--accent:#2049da;--rule:#ced3df;--paper:#faf9f5}
+body{margin:0;background:var(--paper);font:17px/1.5 system-ui,sans-serif;color:var(--ink)}
+main,nav,footer{margin:auto;width:min(1120px,91%)}
+nav,footer,.row,.options,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav,footer{padding:23px 0;font-size:15px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--rule)}footer{margin-top:60px;border-top:1px solid var(--rule)}
+nav a,footer a{color:inherit;text-decoration:none}nav a:first-child{margin-right:auto;font-weight:800;font-size:19px}nav a+a{margin-left:12px}
+a{color:var(--accent);text-underline-offset:4px;font-weight:650}
+a:hover{text-decoration:underline}
+a:focus-visible,input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ca4603;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.07;letter-spacing:-.048em;text-wrap:balance}
+h1{font-size:clamp(46px,6.8vw,90px);margin:16px 0 23px}
+h2{font-size:34px}h3{font-size:24px}p{max-width:60ch;text-wrap:pretty}
+.hero,.split{display:grid;grid-template-columns:1.3fr 1fr;gap:6%;padding:58px 0;align-items:center}
+.hero p,.split .intro{font-size:clamp(18px,1.6vw,22px);letter-spacing:-.025em}
+.eyebrow,.meta,small{font:600 14px/1.5 ui-monospace,monospace;display:block;color:#49556c}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.feature{background:#ffccd9;color:var(--ink);padding:22px 25px;border-radius:20px;display:block;text-decoration:none;position:relative;overflow:hidden}
+.feature .meta,.shell .meta{display:flex;color:inherit}
+.feature:hover{text-decoration:none}.feature:hover strong{text-decoration:underline}
+.pig{position:relative;display:flex;align-items:center;justify-content:center;padding:10px;margin-bottom:12px;background:radial-gradient(#15224223 1px,transparent 1.4px);background-size:16px 16px;border-radius:12px}
+.pig svg{width:43%;max-height:140px}.feature svg{width:57%;max-height:180px}.pig span{background:white;border:2px solid var(--ink);padding:9px 14px;border-radius:12px 12px 12px 0;transform:translate(-12%, -42%) rotate(3deg);font:bold 16px monospace}
+.feature strong{font-size:20px}.feature small{color:inherit;font-weight:500}
+.options{flex-wrap:wrap;padding:22px 0 14px}.options input{padding:12px 16px;border:1px solid #a9b0c3;border-radius:10px;width:245px;background:white;font:inherit}
+button,.cta{border:1px solid #b8c0d3;border-radius:9px;padding:10px 15px;font:650 15px/1.35 system-ui;cursor:pointer;color:inherit;background:white;margin:4px 5px 4px 0}
+button:hover,.cta:hover{border-color:var(--accent);color:var(--accent)}
+button.active,.cta{background:var(--accent);border-color:var(--accent);color:white}
+button.active:hover,.cta:hover{background:#1937a0;color:#fff}
+.list{display:grid;grid-template-columns:1fr 1fr;column-gap:42px}
+article{display:grid;grid-template-columns:54px 1fr;gap:16px;padding:27px 0 30px;border-top:1px solid var(--rule)}
+article h3 a{color:inherit;text-decoration:none}article p{margin:7px 0 10px}article small{font-size:13px;margin-bottom:14px}
+article a+a{margin-left:20px;color:#485469}
+[hidden]{display:none!important}
+.pink{--tone:#ffccd9}.blue{--tone:#c6dbff}.green{--tone:#a8e9d4}.orange{--tone:#ffbd99}.purple{--tone:#d7c9fc}.yellow{--tone:#f9de83}
+.icon{display:inline-grid;place-items:center;background:var(--tone);height:54px;width:54px;border-radius:14px;vertical-align:middle}
+.split{grid-template-columns:minmax(0,4fr) minmax(0,5fr);align-items:start;gap:5%}
+.split h1{font-size:clamp(42px,5.2vw,72px);overflow-wrap:anywhere}
+.split p,.split aside{margin:15px 0}.split .eyebrow{margin-top:18px}
+aside{border-left:4px solid var(--tone);padding-left:16px}
+.shell{border:1px solid #bdc3d1;border-radius:18px;overflow:hidden;background:white;box-shadow:0 9px 0 #1522420b}
+.shell .meta{padding:10px 20px;background:var(--tone);font-size:15px}.meta button{padding:7px 15px;border-color:transparent;margin:0}
+#screen{padding:23px;overflow-wrap:anywhere}#screen p,#screen h3,#screen small{margin:10px 0}#screen h3{font-size:21px;letter-spacing:-.025em}
+.row{padding:12px 0;border-bottom:1px solid #e0e3eb;margin-bottom:8px}
+.row b{text-align:right;font-size:16px}.row span{min-width:0}
+.row small{margin:0!important}
+.notice{padding:14px 18px;margin:16px 0 0;border-radius:10px;background:#fff0db;color:#753a00}
+.good{background:#d9f6ea;color:#125942}
+.bar{display:grid;align-items:center;gap:10px;grid-template-columns:26% 1fr auto;margin:16px 0;font-size:16px}
+.bar i{height:14px;background:#e8edf6;border-radius:4px}.bar em{display:block;border-radius:4px;height:100%;background:var(--accent)}
+label,summary{display:block;margin:20px 0 8px;cursor:pointer;font-weight:650}summary{display:list-item}
+input[type=range]{display:block;width:100%;accent-color:var(--accent)}
+pre{white-space:pre-wrap;background:#162340;color:#fff;padding:14px;border-radius:10px;font-size:16px}
+.field{position:relative;background:repeating-linear-gradient(90deg,#116047 0 9.5%,#e6faf2 9.5% 10%);height:78px;border-radius:6px;overflow:hidden}
+.field b{position:absolute;top:16px;transform:translateX(-50%);font-size:30px}
+.cells{display:block;color:#322093;background:#f2ecff;margin-top:18px;width:100%;shape-rendering:crispEdges}
+@media(max-width:850px){.hero,.split{grid-template-columns:minmax(0,1fr);gap:28px;padding:30px 0}.hero .feature{max-width:540px}.feature .pig{margin:4px 0;padding:0}.feature svg{max-height:106px}.list{grid-template-columns:1fr}.options input{width:100%}.options button{padding:9px 11px}.split .intro{font-size:18px}nav{gap:6px;padding:15px 0}#screen{padding:16px}article{grid-template-columns:42px 1fr;gap:12px}.icon{width:42px;height:42px}.bar{font-size:14px}.row{font-size:16px}.split h1{margin:12px 0}.split p{margin:11px 0}footer{margin-top:24px}.split .eyebrow{margin:10px 0}.pig span{font-size:14px}.shell .meta{padding:10px 14px}}
+@media(max-width:400px){nav a+a{margin-left:4px}nav{font-size:14px}nav a:first-child{font-size:17px}.options button{font-size:14px}.feature{padding:17px}.feature strong{font-size:17px}}
+
+</style>
+</head>
+<body>
+<nav><a href="https://luke-jones.ljjones31.chatgpt.site/">Luke Jones</a><a href="https://luke-jones.ljjones31.chatgpt.site/">All demos</a><a href="https://github.com/lukejones3">GitHub</a><a href="https://www.linkedin.com/in/luke-j-78a02121b/">LinkedIn</a></nav>
+<main>
+
+<div class="split blue">
+<section>
+<span class="icon"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 17l3 3 5-6"/></svg></span>
+<div class="eyebrow">Personal dashboard</div>
+<h1>Life Control Plane</h1>
+<p class="intro"><b>What can I finish before lunch?</b></p><p>I wanted to see tasks and deadlines across several projects without bouncing between apps. I built one dashboard to decide what to tackle next.</p>
+<aside>Set a time budget, check something off and see which tasks now fit.</aside>
+<a href="https://github.com/lukejones3/life-control-plane">See the code on GitHub</a>
+</section>
+<section class="shell"><div class="meta">Interactive example <button id="reset">Reset</button></div>
+<div id="screen" aria-live="polite"><noscript>Turn on JavaScript to run this example.</noscript></div></section>
+<section><p>The demo works with a temporary checklist. The public app also has project, career and planning views.</p><small>Project tools · TypeScript · Dashboard · PWA</small></section>
+</div>
+</main>
+<footer><span>Luke Jones · Kansas City</span><a href="https://www.linkedin.com/in/luke-j-78a02121b/">Get in touch on LinkedIn</a></footer>
+<script>
+(function start(factory,pig){
+ let state=factory()
+ const screen=document.querySelector('#screen')
+ const ui={
+ pig,
+ button:(k,t,a=false)=>'<button data-key="'+k+'" class="'+(a?'active':'')+'">'+t+'</button>',
+ row:(a,b)=>'<div class="row"><span>'+a+'</span><b>'+b+'</b></div>',
+ notice:(t,ok)=>'<div role="status" class="notice '+(ok?'good':'')+'">'+t+'</div>',
+ bar:(t,n,max,label)=>'<div class="bar"><span>'+t+'</span><i><em style="width:'+100*n/max+'%"></em></i><b>'+label+'</b></div>',
+ slider:(k,t,n,min,max,step)=>'<label>'+t+' · <output>'+n+'</output><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+n+'" data-key="'+k+'"></label>'
+ }
+ function paint(k){
+ const open=screen.querySelector('details[open]')
+ screen.innerHTML=state.view(ui)
+ if(open&&k!=null)screen.querySelector('details').open=true
+ if(k!=null)screen.querySelector('[data-key="'+k+'"]')?.focus({preventScroll:true})
+ }
+ function fire(e){
+ const k=e.target.dataset.key
+ if(k==null)return
+ state.act(k,e.target.value)
+ paint(k)
+ }
+ screen.onclick=e=>{if(e.target.tagName==='BUTTON')fire(e)}
+ screen.oninput=e=>{e.target.closest('label').querySelector('output').value=e.target.value}
+ screen.onchange=fire
+ document.querySelector('#reset').onclick=()=>{state=factory();paint()}
+ paint()
+})(
+function control(){
+ let budget=45
+ const tasks=[["Review edit",25,false],["Approve artwork",10,false],["Send proposal",20,false],["Update schedule",15,false]]
+ return {act(k,v){if(k==="time")budget=+v;else tasks[k][2]=!tasks[k][2]},view({slider,button,row,notice}){
+ let left=budget,plan=[]
+ for(const [task,cost,done] of tasks)if(!done&&cost<=left){plan.push(task);left-=cost}
+ return slider("time","Minutes available",budget,10,90,5)+
+ tasks.map(([task,cost,done],i)=>row(button(i,(done?"✓ ":"")+task,done),cost+" min")).join("")+
+ notice(plan.length?"In priority order · "+plan.join(", "):tasks.every(t=>t[2])?"Everything is done.":"Nothing else fits.",true)+row("Time left after plan",left+" min")
+ }}
+},
+function pig(msg){
+return '<div class="pig"><svg viewBox="0 0 56 40" aria-hidden="true" shape-rendering="crispEdges"><ellipse cx="28" cy="36" rx="20" ry="2" fill="#172341" opacity=".18"/><path fill="#18213e" d="M6 18h4v-5h4V9h4V4h5v2h3v3h11V5h6v3h2v6h3v5h4v9h-5v3h-4v5h-7v-4H22v4h-7v-5h-3v-3H9v-7H4v-6h4v2H6z"/><path fill="#ff91a4" d="M11 19h2v-5h4v-3h3V6h2v2h2v4h15V7h2v3h2v6h3v12h-5v2H17v-2h-3v-3h-3z"/><path fill="#ffbac3" d="M14 19h2v-4h4v-2h19v3h5v10h-5v2H19v-2h-5z"/><path fill="#19233c" d="M25 18h3v4h-3zm16 0h3v4h-3zm-9 3h15v7H32z"/><path fill="#ff728c" d="M34 22h15v4H34zM17 30h3v4h-3zm21 0h3v4h-3z"/><path fill="#57273a" d="M37 23h2v2h-2zm7 0h2v2h-2z"/><path fill="#fff" d="M5 3h2v3h3v2H7v3H5V8H2V6h3zM49 9h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg><span>'+msg+'</span></div>'
+}
+)
+</script>
+</body>
+</html>
