@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:54:29.096Z",
+  "generatedAt": "2026-12-29T18:08:31.136Z",
   "owner": "lukejones3",
   "totals": {
-    "commits7d": 0,
-    "commits30d": 8,
+    "commits7d": 4,
+    "commits30d": 12,
     "activeProjects": 4
   },
   "projects": [
@@ -14,10 +14,10 @@
       "repo": "job-market-analytics",
       "repository": "https://github.com/lukejones3/job-market-analytics",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 1,
-      "lastCommitAt": "2026-12-14T19:14:25Z",
-      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
+      "commits7d": 1,
+      "commits30d": 2,
+      "lastCommitAt": "2026-12-28T23:27:32Z",
+      "lastCommitMessage": "Explain Lander data pipeline with a runnable browser example"
     },
     {
       "id": "life-control-plane",
@@ -25,10 +25,10 @@
       "repo": "life-control-plane",
       "repository": "https://github.com/lukejones3/life-control-plane",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 1,
-      "lastCommitAt": "2026-12-14T19:14:32Z",
-      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
+      "commits7d": 1,
+      "commits30d": 2,
+      "lastCommitAt": "2026-12-28T23:27:38Z",
+      "lastCommitMessage": "Explain Life Control Plane with a runnable browser example"
     },
     {
       "id": "life-topology-lab",
@@ -36,10 +36,10 @@
       "repo": "life-topology-lab",
       "repository": "https://github.com/lukejones3/life-topology-lab",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 1,
-      "lastCommitAt": "2026-12-14T19:14:30Z",
-      "lastCommitMessage": "Rewrite README around the actual project and how to use it"
+      "commits7d": 1,
+      "commits30d": 2,
+      "lastCommitAt": "2026-12-28T23:27:39Z",
+      "lastCommitMessage": "Explain Life Topology Lab with a runnable browser example"
     },
     {
       "id": "portfolio",
@@ -47,18 +47,13 @@
       "repo": "luke-jones-portfolio",
       "repository": "https://github.com/lukejones3/luke-jones-portfolio",
       "defaultBranch": "main",
-      "commits7d": 0,
-      "commits30d": 5,
-      "lastCommitAt": "2026-12-14T19:18:56Z",
-      "lastCommitMessage": "Link runnable project samples from portfolio and correct ATS count"
+      "commits7d": 1,
+      "commits30d": 6,
+      "lastCommitAt": "2026-12-28T23:28:21Z",
+      "lastCommitMessage": "Publish the demo gallery, replace stale links and use a fictional archive"
     }
   ],
   "contributionDays": [
-    {
-      "date": "2025-12-30",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-31",
       "count": 0,
@@ -1871,11 +1866,44 @@
     },
     {
       "date": "2026-12-28",
+      "count": 4,
+      "level": 3
+    },
+    {
+      "date": "2026-12-29",
       "count": 0,
       "level": 0
     }
   ],
   "recentCommits": [
+    {
+      "projectId": "portfolio",
+      "projectName": "Evidence portfolio",
+      "sha": "f8237e6",
+      "timestamp": "2026-12-28T23:28:21Z",
+      "message": "Publish the demo gallery, replace stale links and use a fictional archive"
+    },
+    {
+      "projectId": "life-topology-lab",
+      "projectName": "Life Topology Lab",
+      "sha": "37ebacf",
+      "timestamp": "2026-12-28T23:27:39Z",
+      "message": "Explain Life Topology Lab with a runnable browser example"
+    },
+    {
+      "projectId": "life-control-plane",
+      "projectName": "Life Control Plane",
+      "sha": "5ff5bf1",
+      "timestamp": "2026-12-28T23:27:38Z",
+      "message": "Explain Life Control Plane with a runnable browser example"
+    },
+    {
+      "projectId": "lander-data",
+      "projectName": "Lander data platform",
+      "sha": "8cdc928",
+      "timestamp": "2026-12-28T23:27:32Z",
+      "message": "Explain Lander data pipeline with a runnable browser example"
+    },
     {
       "projectId": "portfolio",
       "projectName": "Evidence portfolio",
@@ -2057,34 +2085,6 @@
       "sha": "ff12b6d",
       "timestamp": "2026-10-25T03:28:25Z",
       "message": "Verify clean resume parser installation and document production recovery checks"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "a91e627",
-      "timestamp": "2026-10-25T03:23:05Z",
-      "message": "Monitor partial direct-host failure rates and isolate runtime environments"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "be977b4",
-      "timestamp": "2026-10-25T03:21:28Z",
-      "message": "Patch audited Python dependencies and automate encrypted off-host recovery"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "175157c",
-      "timestamp": "2026-10-25T02:52:21Z",
-      "message": "Continue validated discovery after provider outages and resume Google quota service"
-    },
-    {
-      "projectId": "lander-data",
-      "projectName": "Lander data platform",
-      "sha": "cf79d75",
-      "timestamp": "2026-10-25T02:49:56Z",
-      "message": "Grant and validate web account cleanup and milestone permissions"
     }
   ]
 }
